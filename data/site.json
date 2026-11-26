@@ -1,5 +1,5 @@
 {
-  "event": {"date":"2026-12-06T09:00:00+05:30","dateLabel":"6th December 2026","registerUrl":"https://forms.gle/xN2eExVSLtFnEsXT9","techxpressUrl":"#","instagram":"#","email":"contact@abinya.in"},
+  "event": {"date":"2026-12-06T09:00:00+05:30","dateLabel":"6th December 2026","registerUrl":"https://forms.gle/xN2eExVSLtFnEsXT9","techxpressUrl":"https://soatechxpress.in/","instagram":"https://www.instagram.com/soatechxpress","email":"team@soatechxpress.in"},
   "stats": [{"label":"Teams on one floor","value":30},{"label":"Showcase projects","value":20},{"label":"TechXpress finalists","value":10},{"label":"Panel discussions","value":2}],
   "collage": ["https://www.abinya.in/gallery/f1.webp","https://www.abinya.in/gallery/f2.webp","https://www.abinya.in/gallery/f3.webp","https://www.abinya.in/gallery/f4.webp"],
   "schedule": [{"time":"Morning","what":"Exhibition opens"},{"time":"Midday","what":"Panel discussion 1"},{"time":"Afternoon","what":"Panel discussion 2"},{"time":"Evening","what":"Felicitation of Abinya 3.1 and SOA TechXpress winners"},{"time":"Night","what":"Cultural night"}],
@@ -21,7 +21,7 @@
   "editions": [
     {"year":"2024","name":"ABINYA 1.0","students":100,"projects":30,"url":"https://proxima-website.vercel.app/"},
     {"year":"2025","name":"ABINYA 2.0","students":120,"projects":35,"url":"https://abinya.vercel.app/"},
-    {"year":"2026","name":"ABINYA 3.0","students":"154","projects":"51","url":"#"}
+    {"year":"2026","name":"ABINYA 3.0","students":"154","projects":"51","url":"https://www.abinya.in/"}
   ],
 
 
@@ -61,5 +61,5 @@
     {"name":"Dr Bibekananda Jena","role":"EEE/EE Coordinator","photo":"https://www.abinya.in/Faculty/f4.webp"},
     {"name":"Dr. Asim Dey","role":"EV Projects Coordinator","photo":"https://www.abinya.in/Faculty/f5.webp"}
   ],
-  "venue": {"address":"3rd Floor, Central Library, ITER, Siksha ’O’ Anusandhan University, Bhubaneswar","students":[{"name":"ratikanta Behera","phone":"+91 9876543210"},{"name":"Trishna Yadav","phone":"+91 8765432109"}],"facultyEmail":"ratikanta@design.com"}
+  "venue": {"address":"3rd Floor, Central Library, ITER, Siksha ’O’ Anusandhan University, Bhubaneswar","students":[{"name":"","phone":""}],"facultyEmail":""}
 }
